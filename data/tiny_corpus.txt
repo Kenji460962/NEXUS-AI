@@ -1,0 +1,7 @@
+NEXUS AI is an independent language model project.
+A language model learns patterns in text by predicting the next token.
+A transformer uses attention to process relationships between tokens.
+Training begins with data, a tokenizer, a model, and an optimization process.
+The model receives a sequence and predicts what comes next.
+A good experiment records its configuration, metrics, and checkpoint.
+NEXUS AI is built step by step, with careful testing and honest evaluation.
